@@ -1,33 +1,29 @@
-This is a [Plasmo extension](https://docs.plasmo.com/) project bootstrapped with [`plasmo init`](https://www.npmjs.com/package/plasmo).
+# 🛡️ IAM Graph Master
+**Advanced AWS IAM Policy Visualizer & Security Auditor**
 
-## Getting Started
+IAM Graph Master es una extensión de navegador de código abierto diseñada para arquitectos Cloud y profesionales de DevOps. Permite transformar políticas JSON de AWS IAM complejas en diagramas de flujo interactivos, facilitando la identificación de permisos excesivos y brechas de seguridad.
 
-First, run the development server:
+## 🚀 Características Principales
+* **Visualización Dinámica**: Convierte sentencias JSON en grafos dirigidos usando React Flow.
+* **Análisis de Riesgo**: Algoritmo local que resalta permisos peligrosos (Wildcards, AdminAccess).
+* **Privacy First**: Todo el procesamiento ocurre localmente en el navegador. No se envían datos a servidores externos.
+* **BYOK (Bring Your Own Key)**: Integración opcional con IA para auditorías profundas de seguridad.
 
-```bash
-pnpm dev
-# or
-npm run dev
-```
+### ☁️ Salesforce Intelligence
+* **Flow Metadata Auditor**: Analiza archivos `.flow-meta.xml` para detectar antipatrones de diseño.
+* **Governor Limits Guard**: Identifica visualmente posibles violaciones a los límites de ejecución de Salesforce.
 
-Open your browser and load the appropriate development build. For example, if you are developing for the chrome browser, using manifest v3, use: `build/chrome-mv3-dev`.
+## 🛠️ Stack Tecnológico
+* [Plasmo Framework](https://docs.plasmo.com/) - Extensión de navegador de última generación.
+* [React](https://reactjs.org/) - Interfaz de usuario declarativa.
+* [React Flow](https://reactflow.dev/) - Biblioteca para diagramas interactivos.
+* [Lucide React](https://lucide.dev/) - Iconografía técnica.
 
-You can start editing the popup by modifying `popup.tsx`. It should auto-update as you make changes. To add an options page, simply add a `options.tsx` file to the root of the project, with a react component default exported. Likewise to add a content page, add a `content.ts` file to the root of the project, importing some module and do some logic, then reload the extension on your browser.
+## 📦 Instalación para Desarrolladores
+1. Clona el repositorio: `git clone https://github.com/tu-usuario/iam-graph-master`
+2. Instala dependencias: `pnpm install`
+3. Inicia en modo desarrollo: `pnpm dev`
+4. Carga la carpeta `build/chrome-mv3-dev` en Chrome (Extensiones > Load Unpacked).
 
-For further guidance, [visit our Documentation](https://docs.plasmo.com/)
-
-## Making production build
-
-Run the following:
-
-```bash
-pnpm build
-# or
-npm run build
-```
-
-This should create a production bundle for your extension, ready to be zipped and published to the stores.
-
-## Submit to the webstores
-
-The easiest way to deploy your Plasmo extension is to use the built-in [bpp](https://bpp.browser.market) GitHub action. Prior to using this action however, make sure to build your extension and upload the first version to the store to establish the basic credentials. Then, simply follow [this setup instruction](https://docs.plasmo.com/framework/workflows/submit) and you should be on your way for automated submission!
+---
+Desarrollado con enfoque en seguridad y eficiencia por **Daniel Martinez Garcia - danirl_mg_nn@hotmail.com**.
